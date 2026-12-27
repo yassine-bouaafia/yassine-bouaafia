@@ -1,16 +1,26 @@
-## Hi there 👋
+# Yassine Bouaafia
 
-<!--
-**yassine-bouaafia/yassine-bouaafia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en M2 Statistique et Économie du Risque à l'Université Paris Nanterre.
 
-Here are some ideas to get you started:
+Je recherche un **stage de 6 mois à partir de mars 2027** en gestion des risques, statistique et data analyse.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Ce que je fais
+
+- **Risque financier** : volatilité, bêta, VaR (normale, historique, Cornish-Fisher), Expected Shortfall, backtesting (test de Kupiec)
+- **Séries temporelles** : modèles SARIMA et GARCH, prévision et backtesting
+- **Data** : nettoyage, structuration et analyse de données, tableaux de bord de suivi des KPIs
+
+## Outils
+
+R, SQL, Excel, Python (pandas), Power BI
+
+## Projets
+
+- **Analyse de risque d'un portefeuille multi-actifs** : six portefeuilles comparés (bêta, volatilité, VaR, ES, backtesting), avec un focus sur l'effet de la crypto sur le risque
+- **Prévision de sinistres en assurance** : modèles SARIMA et GARCH, validés par backtesting (R)
+
+*(les dépôts détaillés arrivent ci-dessous)*
+
+## Me contacter
+
+[LinkedIn](https://www.linkedin.com/in/yassine-bouaafia/)
