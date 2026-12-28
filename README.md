@@ -19,7 +19,7 @@ R, SQL, Excel, Python (pandas), Power BI
 - **Analyse de risque d'un portefeuille multi-actifs** : six portefeuilles comparés (bêta, volatilité, VaR, ES, backtesting), avec un focus sur l'effet de la crypto sur le risque
 - **Prévision de sinistres en assurance** : modèles SARIMA et GARCH, validés par backtesting (R)
 
-*(les dépôts détaillés arrivent ci-dessous)*
+- [portfolio-risk-analysis](https://github.com/yassine-bouaafia/portfolio-risk-analysis) : analyse du risque d'un portefeuille multi-actifs en R (bêta, VaR, Expected Shortfall)
 
 ## Me contacter
 
